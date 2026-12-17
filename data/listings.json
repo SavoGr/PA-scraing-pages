@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T20:34:30.113Z",
-  "lastRunAt": "2026-12-17T20:27:38.732Z",
+  "updatedAt": "2026-12-17T21:00:10.835Z",
+  "lastRunAt": "2026-12-17T20:54:14.310Z",
   "listings": [
     {
       "id": "31132463",
@@ -994,6 +994,96 @@
       "foundAt": "2026-12-17T20:27:38.732Z",
       "images": [
         "images/27480963/1.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "31139582",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/31139582/volkswagen-touareg-30-tdidsgregch#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Touareg 3.0 TDI/DSG/REG/CH 2014. godište",
+      "price": "14.790 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Dizel | 2014",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Valjevo",
+      "phone": "063/253-656",
+      "search": "Volkswagen G60",
+      "foundAt": "2026-12-17T20:54:14.310Z",
+      "images": [
+        "images/31139582/1.jpg",
+        "images/31139582/2.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "30771593",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/30771593/volkswagen-golf-7-20-gti#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Golf 7 2.0 GTI 2018. godište",
+      "price": "19.990 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Benzin | 2018",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "",
+      "phone": "064/140-5578",
+      "search": "Volkswagen G60",
+      "foundAt": "2026-12-17T20:54:14.310Z",
+      "images": [
+        "images/30771593/1.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "26826236",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/26826236/volkswagen-golf-8-15-etsi-dsg-life#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Golf 8 1.5 eTSI DSG Life 2026. godište - Novo",
+      "price": "28.890 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Benzin | 2026",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Beograd",
+      "phone": "063/104-1200",
+      "search": "Volkswagen VR6",
+      "foundAt": "2026-12-17T20:54:14.310Z",
+      "images": [
+        "images/26826236/1.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "31267753",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/31267753/volkswagen-golf-8-20#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Golf 8 2.0 2021. godište",
+      "price": "15.300 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Dizel | 2021",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Bor",
+      "phone": "062/845-2208",
+      "search": "Volkswagen VR6",
+      "foundAt": "2026-12-17T20:54:14.310Z",
+      "images": [
+        "images/31267753/1.jpg",
+        "images/31267753/2.jpg"
       ],
       "description": "",
       "specs": {}
