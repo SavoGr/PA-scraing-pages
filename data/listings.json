@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T21:00:10.835Z",
-  "lastRunAt": "2026-12-17T20:54:14.310Z",
+  "updatedAt": "2026-12-18T05:14:20.467Z",
+  "lastRunAt": "2026-12-18T05:08:46.267Z",
   "listings": [
     {
       "id": "31132463",
@@ -1084,6 +1084,97 @@
       "images": [
         "images/31267753/1.jpg",
         "images/31267753/2.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "26998624",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/26998624/volkswagen-touareg#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Touareg 2014. godište",
+      "price": "16.999 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Dizel | 2014",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Kragujevac",
+      "phone": "065/510-0792",
+      "search": "Volkswagen G60",
+      "foundAt": "2026-12-18T05:08:46.267Z",
+      "images": [
+        "images/26998624/1.jpg",
+        "images/26998624/2.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "31207235",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/31207235/volkswagen-tiguan-rata-odelegance#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Tiguan RATA OD/ELEGANCE 2023. godište",
+      "price": "23.999 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Dizel | 2023",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Pančevo",
+      "phone": "069/302-0655",
+      "search": "Volkswagen G60",
+      "foundAt": "2026-12-18T05:08:46.267Z",
+      "images": [
+        "images/31207235/1.jpg",
+        "images/31207235/2.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "25993658",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/25993658/volkswagen-t-cross-10-tsi-dsg-life#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen T-Cross 1.0 TSI DSG Life 2026. godište - Novo",
+      "price": "24.990 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Benzin | 2026",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Beograd",
+      "phone": "063/104-1200",
+      "search": "Volkswagen VR6",
+      "foundAt": "2026-12-18T05:08:46.267Z",
+      "images": [
+        "images/25993658/1.jpg"
+      ],
+      "description": "",
+      "specs": {}
+    },
+    {
+      "id": "31263754",
+      "url": "https://www.polovniautomobili.com/auto-oglasi/31263754/volkswagen-tiguan-20-tdi-r-line-dsg#paPage=srchpg&paSection=tsbx&paPromo=true&paPageNo=1",
+      "title": "Volkswagen Tiguan 2.0 TDI R-LINE DSG 2019. godište",
+      "price": "19.990 €",
+      "year": "",
+      "mileage": "",
+      "fuel": "Dizel | 2019",
+      "power": "",
+      "engineSize": "",
+      "transmission": "",
+      "bodyType": "",
+      "location": "Novi Sad",
+      "phone": "065/227-3273",
+      "search": "Volkswagen VR6",
+      "foundAt": "2026-12-18T05:08:46.267Z",
+      "images": [
+        "images/31263754/1.jpg",
+        "images/31263754/2.jpg"
       ],
       "description": "",
       "specs": {}
